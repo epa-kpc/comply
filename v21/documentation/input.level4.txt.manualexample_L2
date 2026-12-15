@@ -26,7 +26,7 @@ Building width (m)                   |50.
 Stack flow rate (m3/s)               |0.
 Stack diameter (m)                   |0.
 Stack temperature (C)                |12.78
-Vertical momentum (YES or NO)        |NO
+Receptor on building? (ONB or NO)    |NO
 Distance to vegetebles source (m)    |200.
 Distance to milk source (m)          |200.
 Distance to meat source (m)          |200.
